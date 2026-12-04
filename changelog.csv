@@ -6620,3 +6620,5 @@ Fecha, ID, Tipo cambio, Campo, Valor anterior, Valor actual, Usuario
 2026-11-17,66454ANGIO,Registro editado,estatus,Aceptado/Válido,Sinónimo,Bot validacion
 2026-11-17,66454ANGIO,Registro editado,id_valido,66454ANGIO,14195ANGIO,Bot validacion
 2026-11-17,66454ANGIO,Registro editado,taxon_valido,Euphorbia polycarpa var. mejamia,Euphorbia polycarpa,Bot validacion
+2026-12-03,75111ANGIO,Registro editado,id_valido,279983ANGIO,,Bot validacion
+2026-12-03,75111ANGIO,Registro editado,taxon_valido,Selenicereus trigonus,,Bot validacion

@@ -150596,3 +150596,16 @@
 | createdAt | updatedAt | taxon | estatus | id_valido | taxon_valido | referencia | categoria_agrobiodiversidad | es_parientesilvestre | es_domesticado | es_quelite | comentarios_revision | usuario |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2023-02-20 05:03:42.694+00 | 2026-10-29 02:15:27.425+00 | Euphorbia polycarpa var. mejamia | Aceptado/Válido | 66454ANGIO | Euphorbia polycarpa var. mejamia | Goettsch, Bárbara, Tania Urquiza-Haas, Patricia Koleff,, et al. 2021. “Extinction Risk of Mesoamerican Crop Wild Relatives.” PLANTS, PEOPLE, PLANET, September, ppp3.10225. https://doi.org/10.1002/ppp3.10225. |  |  |  |  | Se quitó la etiqueta agrobiodiversidad, se cambió su estatus a sinónimo.  - REVISAR ETIQUETA AGROBIODIVERSIDAD | Bot validacion |
+
+### 2026-12-03
+**Se edito el registro 75111ANGIO.**
+
+**Registro actual:**
+| createdAt | updatedAt | taxon | estatus | id_valido | taxon_valido | referencia | categoria_agrobiodiversidad | es_parientesilvestre | es_domesticado | es_quelite | comentarios_revision | usuario |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2023-02-20 05:04:16.81+00 | 2026-12-04 02:15:33.804+00 | Hylocereus trigonus | Sinónimo |  |  | Goettsch, Bárbara, Tania Urquiza-Haas, Patricia Koleff,, et al. 2021. “Extinction Risk of Mesoamerican Crop Wild Relatives.” PLANTS, PEOPLE, PLANET, September, ppp3.10225. https://doi.org/10.1002/ppp3.10225. |  |  |  |  |  | Bot validacion |
+
+**Registro anterior:**
+| createdAt | updatedAt | taxon | estatus | id_valido | taxon_valido | referencia | categoria_agrobiodiversidad | es_parientesilvestre | es_domesticado | es_quelite | comentarios_revision | usuario |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2023-02-20 05:04:16.81+00 | 2023-08-15 02:15:44.185+00 | Hylocereus trigonus | Sinónimo | 279983ANGIO | Selenicereus trigonus | Goettsch, Bárbara, Tania Urquiza-Haas, Patricia Koleff,, et al. 2021. “Extinction Risk of Mesoamerican Crop Wild Relatives.” PLANTS, PEOPLE, PLANET, September, ppp3.10225. https://doi.org/10.1002/ppp3.10225. |  |  |  |  |  | Bot validacion |
