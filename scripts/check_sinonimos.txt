@@ -1,4 +1,4 @@
-Wed Dec 2 20:50:01 CST 2026
+Thu Dec 3 20:50:01 CST 2026
 Empieza check_sinonimos...
 Successful login
 compara etiquetas
@@ -769,8 +769,7 @@ compara etiquetas
 El sinonimo  75084ANGIO  ya no tiene etiquetas
 
 
-compara etiquetas
-El sinonimo  75111ANGIO  ya no tiene etiquetas
+El id  75111ANGIO  tiene un id_valido None
 
 
 compara etiquetas
